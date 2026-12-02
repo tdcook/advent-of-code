@@ -1,0 +1,4 @@
+#+TITLE: Advent of Code solutions
+#+AUTHOR: Trevor Cook
+
+These are my [[https://adventofcode.com][Advent of Code]] solutions, organized by year and language.
